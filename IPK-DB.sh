@@ -1,9 +1,9 @@
 #!/bin/sh
 set -e
 
-BASE="https://raw.githubusercontent.com/tarekzoka/TiviMateE2/refs/heads/main"
-IPK="enigma2-plugin-extensions-tivimatee2_1.0.14_all.ipk"
-DEB="enigma2-plugin-extensions-tivimatee2_1.0.14_all.deb"
+BASE="https://raw.githubusercontent.com/tarekzoka/EPG-Pro-mizouh/refs/heads/main"
+IPK="enigma2-plugin-extensions-epg-pro-mizouh1984_2.10.0_all.ipk"
+DEB="enigma2-plugin-extensions-epg-pro-mizouh1984_2.10.0_all.deb"
 
 if command -v opkg >/dev/null 2>&1; then
     wget -qO "/tmp/$IPK" "$BASE/$IPK"

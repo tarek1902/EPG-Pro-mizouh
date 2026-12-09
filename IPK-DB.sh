@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-BASE="https://raw.githubusercontent.com/tarekzoka/EPG-Pro-mizouh/refs/heads/main"
+BASE="https://raw.githubusercontent.com/tarek1902/EPG-Pro-mizouh/refs/heads/main/"
 IPK="enigma2-plugin-extensions-epg-pro-mizouh1984_2.10.0_all.ipk"
 DEB="enigma2-plugin-extensions-epg-pro-mizouh1984_2.10.0_all.deb"
 
